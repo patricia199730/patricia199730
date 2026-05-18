@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello, world 🌍
 
-<!--
-**patricia199730/patricia199730** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **patricia199730**, a engineering manager.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Always learning new things
+- 📚 Reading the source is the best documentation
+- 👯 Looking to collaborate on open source
+
+## Tech
+
+`Ansible` `SQLite` `tmux` `Protobuf` `Remix` `C++`
+
+---
+
+_Merge commits make me sad._
